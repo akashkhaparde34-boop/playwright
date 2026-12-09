@@ -1,0 +1,11 @@
+{
+    "firstname": "Akash",
+    "lastname": "Khaparde",
+    "totalprice": 111,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2026-12-01",
+        "checkout": "2026-12-02"
+    },
+    "additionalneeds": "Breakfast/lunch"
+}

@@ -1,0 +1,21 @@
+$kind: http-request
+url: https://restful-booker.herokuapp.com/booking/16633
+method: PATCH
+headers:
+  Cookie: token=3c0ecf29b399d28
+queryParams:
+  - key: ""
+    value: null
+    disabled: true
+body:
+  type: json
+  content: "{\r
+
+    \    \"firstname\" : \"James Brown\",\r
+
+    \    \"lastname\" : \"White\"\r
+
+    }"
+auth:
+  type: noauth
+order: 8000

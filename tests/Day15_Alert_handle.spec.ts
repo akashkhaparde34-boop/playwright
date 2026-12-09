@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test"
 
-test("simple pop up validation", async ({ page }) => {
+test("simple pop up validation", { tag: '@sanity' }, async ({ page }) => {
   await page.goto("https://sdetqa.vercel.app/autoplay", { waitUntil: "domcontentloaded" })
   const popup = page.locator('button#PopUp')
   popup.click()
@@ -12,7 +12,7 @@ test("simple pop up validation", async ({ page }) => {
 })
 
 
-test("simple Alert Validation", async ({ page }) => {
+test("simple Alert Validation", { tag: '@regression' },async ({ page }) => {
   await page.goto("https://sdetqa.vercel.app/autoplay", { waitUntil: "domcontentloaded" })
 
   page.on('dialog', dialog => {
@@ -28,11 +28,11 @@ test("simple Alert Validation", async ({ page }) => {
 
 test("confirmation alert validation", async ({ page }) => {
   await page.goto("https://sdetqa.vercel.app/autoplay")
-  
-   
+
+
   page.on('dialog', dialog => {
     console.log(dialog.type())       // it check type of dialog
-   // expect(dialog.type()).toBe('alert')         //fail 
+    // expect(dialog.type()).toBe('alert')         //fail 
     //expect(dialog.type()).toBe('confirm')     //exact match check 
     expect(dialog.type()).toMatch(/confirm/i);  //partial match check 
     //dialog.accept();
@@ -45,15 +45,14 @@ test("confirmation alert validation", async ({ page }) => {
 
 test.only("Prompt alert validation", async ({ page }) => {
   await page.goto("https://sdetqa.vercel.app/autoplay")
-  
-   
+
+
   page.on('dialog', dialog => {
-    if (dialog.type()=='prompt')
-    {
-     dialog.accept("Test Prompt Alert")
+    if (dialog.type() == 'prompt') {
+      dialog.accept("Test Prompt Alert")
     }
-    else if(dialog.type()=='alert'){
-     dialog.accept()
+    else if (dialog.type() == 'alert') {
+      dialog.accept()
     }
   })
   await page.getByRole('button', { name: 'prompt' }).click()

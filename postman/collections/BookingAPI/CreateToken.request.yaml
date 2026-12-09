@@ -1,0 +1,13 @@
+$kind: http-request
+url: https://restful-booker.herokuapp.com/auth
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\" : \"admin\",\r
+
+    \    \"password\" : \"password123\"\r
+
+    }"
+order: 1000
