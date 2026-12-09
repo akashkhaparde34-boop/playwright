@@ -1,0 +1,12 @@
+[
+    [
+        "customer07@example.test",
+        "Student@123",
+        "valid"
+    ],
+    [
+        "customer07@exa",
+        "Stut@123",
+        "invalid"
+    ]
+]

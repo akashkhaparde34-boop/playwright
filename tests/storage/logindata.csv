@@ -1,0 +1,4 @@
+email,password,validity
+akashkhaparde34@gmail.com,Mypass@,valid
+invaliduser@gmail.com,test123,invalid
+,,invalid

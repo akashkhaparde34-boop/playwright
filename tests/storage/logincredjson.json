@@ -1,0 +1,17 @@
+[
+    {
+        "email": "akashkhaparde34@gmail.com",
+        "password": "Mypass@",
+        "validity": "valid"
+    },
+    {
+        "email": "inid@email.com",
+        "password": "wongpass",
+        "validity": "invalid"
+    },
+    {
+        "email": "",
+        "password": "",
+        "validity": "invalid"
+    }
+]

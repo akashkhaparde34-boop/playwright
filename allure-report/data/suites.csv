@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","31445","day2 test case","chromium","2026-12-08","broken","2026-12-08","","test\Day2.spec.ts","",""
+"","4520","Data paremeterization login invaliduser@gmail.com and test123","chromium","2026-12-08","passed","2026-12-08","","Day51_dataparameterizationlogin.spec.ts","",""
+"","4529","Data paremeterization login and","chromium","2026-12-08","passed","2026-12-08","","Day51_dataparameterizationlogin.spec.ts","",""
+"","5227","Data paremeterization login akashkhaparde34@gmail.com and Mypass@","chromium","2026-12-08","passed","2026-12-08","","Day51_dataparameterizationlogin.spec.ts","",""
+"","4203","dropdown_handling","chromium","2026-12-08","passed","2026-12-08","","Day_09_Dropdown.spec.ts","",""
+"","434","Day52 test case","chromium","2026-12-08","failed","2026-12-08","","test\Day52.spec.ts","",""

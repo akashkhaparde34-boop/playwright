@@ -1,0 +1,6 @@
+$kind: http-request
+url: https://restful-booker.herokuapp.com/booking/16633
+method: DELETE
+headers:
+  Cookie: token=3c0ecf29b399d28
+order: 9000
